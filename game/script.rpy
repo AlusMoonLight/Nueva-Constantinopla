@@ -3,11 +3,12 @@
 default puntos_A =0
 default puntos_B =0
 default puntos_C =0
+default henrietta_broma = False
 
 
 # Declara los personajes usados en el juego como en el ejemplo:
 #intereses amorosos
-define A = Character("Mysty")
+define A = Character("Misty")
 define B = Character("Ginevra")
 define C = Character("Henrietta")
 #protagonista
@@ -35,53 +36,55 @@ label start:
 
     # Presenta las líneas del diálogo.
     
-    " En el comienzo cuando la evolucion estaba en su punto algido,tomo varias ramas dificiles de imaginar. paralelas entre si, pero con un mismo objetivo"
-    " Ehhh"
+    "En el comienzo cuando la evolucion estaba en su punto algido,tomo varias ramas dificiles de imaginar. paralelas entre si, pero con un mismo objetivo"
+    "Ehhh"
     "Esperen "
-    " ¿por que  estoy narrando esto como si fuera una pelicula del 77 que inicia por su IV parte? ¿Aquien le importa esto?"
-    " ..... "
-    " ....."
-    " ....."
-    " ....."
-    " ....."
-    " Wow Espera Sigues Aqui"
-    " Bueno vamos al grano "
-    " Despues de mucho timepo pero MUUUUUCHO tiempo tenemos espescies de diferentes ambitos."
+    "¿por que  estoy narrando esto como si fuera una pelicula del 77 que inicia por su IV parte? ¿Aquien le importa esto?"
+    "..... "
+    "....."
+    "....."
+    "....."
+    "....."
+    "Wow Espera Sigues Aqui"
+    "Bueno vamos al grano "
+    "Despues de mucho timepo pero MUUUUUCHO tiempo tenemos espescies de diferentes ambitos."
     "Bipedas"
-    " sehh no suena tan interesante verdad"
-    " bueno pero prosigamos"
+    "sehh no suena tan interesante verdad"
+    "bueno pero prosigamos"
     "si en su mayoria son bipedas aun que no lo creas tienen diferentes cualidades pero la mas numerosa somos nosotros los humanos"
+    "Luego están los lobos, los conejos, los ciervos, los osos, los zorros, los cocodrilos, las aves y hasta los dinosaurios. Carnívoros y herbívoros compartiendo banqueta y fingiendo que nadie se pone nervioso a la hora de la comida."
     #muestra la  escena del aeropuerto
     "Siglo 21 mexico"
-    show Aiden at left 
+    show aiden at left 
     "estoy apunto de abordar  un avion"
-    " Mis abuelos me acompañaron hasta la sala de espera , que es lo maximo que te dejan hacer de que pusieran esas malditas flias de seguridad.Los dos con la cara de que van al funeral de alguien, que si lo pienso bien mi funeral sera quedarme aqui"
+    "Mis abuelos me acompañaron hasta la sala de espera , que es lo maximo que te dejan hacer desde que pusieran esas benditas filas de seguridad. Los dos con cara de que van al funeral de alguien. Les dije que si era el mío, por lo menos repartieran tamales. No les dio risa."
     "Al fin me aceptaron la ciudadania 18 años esperando ese papel y llego justoa tiempo para que me mandaran a otro lado tipico"
-    " Me voy ala isla Nueva Constantinopla ,yep nombre raro para un lugar que basicamente es el punto de reunion de todas las especies que existen algunas en peligro de extincion incluidas.Suena Dramatico,pero es lo que hay."
+    "Me voy ala isla Nueva Constantinopla ,yep nombre raro para un lugar que basicamente es el punto de reunion de todas las especies que existen algunas en peligro de extincion incluidas.Suena Dramatico,pero es lo que hay."
     P "Hasta pronto, abuelitos.Prometo venir  visitarlos lo mas seguido posible"
-    show Abuela at right 
+    show abuela at right 
     B1"Cuidate mucho, hijo mio. Ya sabes que aqui estaremos siempre para ti"
     P"Si, Abuela.Lose"
     "Y lo se de verdad Ese es el problema"
-    hide Abuela 
+    hide abuela 
     # escena llegada ala isla
+    "El aeropuerto de la isla parecía arca de Noé con sala de equipaje. Una jirafa se agachaba para pasar por migración, una familia de nutrias peleaba con una maleta y un triceratops pedía perdón cada vez que volteaba."
     "Al bajar del avión, mis padres estaban ahí esperándome. Los dos con cara de misión cumplida, como si acabaran de terminar un videojuego difícil en el que yo era el jefe final."
-    "¿Quién en su sano juicio pare a un hijo en otro país? Los mexicanos, aparentemente. Aunque lo mío fue al revés: ellos son de la isla, yo nací en México por una serie de eventos que algún día alguien me explicará de manera satisfactoria."
+    "¿Quién en su sano juicio tiene un hijo en otro país? Mis papás, aparentemente. Fueron a México de visita, un viaje cortito, y yo decidí nacer en casa de una amiga de mi mamá. Luego vinieron los papeles, y me quedé allá dieciocho años."
     "El plan de mis padres era simple: cumples dieciocho, entras a la universidad, y la universidad resulta que está aquí. Lógica impecable si la tuya no es la vida que ya tenías hecha en otro lugar. Pero bueno."
     "El que más resaltaba era mi hermano mayor, Michael. Un tipo alto, con la misma cara que yo pero como si alguien hubiera abierto las opciones del personaje y hubiera subido todos los atributos físicos al máximo. Claramente a mí me tocó la versión base del modelo."
     
     
-    "Me miró con la misma expresión que tiene la gente cuando llega alguien a una reunión sin ser invitado."
-    "Tranquilo, viejo. Voy a vivir en el dormitorio de la universidad, no en tu cuarto."
-    "Saludé a todos, me llevaron a la universidad... y me dejaron ahí."
-    "Malditos."
+    "Me miró muy serio. Demasiado serio. Supuse que así saludaban aquí y que alguien tenía que romper el hielo."
+    P "Tranquilo, viejo. Voy a vivir en el dormitorio de la universidad, no en tu cuarto."
+    "No se rio. Qué gente tan formal."
+    "Saludé a todos, me llevaron a la universidad y, después de que mi mamá me preguntara tres veces si llevaba todo, me dejaron ahí."
     "Bueno. Es hora de empezar."
 
      #  escena 4: Lunes — Pasillo del campus / Primer encontronazo
      #pasillo_campus 
 
-    "Algo que no mencioné todavía: mido 1.67 m."
-    "En México eso no era un problema. En México era una estadística. Aquí, rodeado de dinosaurios, mapaches, buitres y lo que sea que haya decidido matricularse este semestre, eso se convierte en que literalmente no puedo ver la cara del tipo que me tiene acorralado contra la pared porque su torso me bloquea el horizonte visual completo."
+    "Algo que no mencioné todavía: mido 1.67 m. Ni un milímetro más."
+    "En México eso no era un problema. En México era una estadística. Aquí, rodeado de raptores, lobos, osos, caimanes, ciervos con astas que no caben en las puertas, conejos, hienas, águilas y lo que sea que haya decidido matricularse este semestre, eso se convierte en que literalmente no puedo ver la cara del tipo que me tiene acorralado contra la pared porque su torso me bloquea el horizonte visual completo."
 
     E "Oye. Tú. ¿Quién eres? ¿Qué haces aquí? Y más importante... ¿por qué no tienes personalidad? Eso es demasiado cliché."
 
@@ -101,14 +104,15 @@ label start:
 
     "El campus es objetivamente demasiado grande para alguien que llegó ayer. No es que esté perdido. Es que cada vez que le pregunto a alguien dónde queda algo, me señalan en una dirección diferente. Llevaba tres indicaciones contradictorias y decidí que explorar a ciegas era estadísticamente igual de eficiente."
     "Lo bueno de ser nuevo es que nadie espera nada de ti todavía. Lo malo es lo mismo."
-    "Caminando por los pasillos noto que todo el mundo aquí se mueve con una seriedad que me parece exagerada para un lunes de primera semana. Como si ya tuvieran algo que perder. Demonios, chicos, no son japoneses. Ellos al menos le meten otras personalidades aunque sean así en la realidad."
+    "Los pasillos tienen puertas de tres tamaños. Un topo me pasó entre los pies, un alce atoró la mochila en el marco y un pterodáctilo cortó camino por el techo como si nada."
+    "Caminando por los pasillos noto que todo el mundo aquí se mueve con una seriedad que me parece exagerada para un lunes de primera semana. Como si ya tuvieran algo que perder. Relájense, chicos, que no son japoneses. Y hasta ellos le meten otras personalidades."
     "Me regresé al cuarto. Lo bueno es que no hay dormitorios compartidos."
 
      #  escena 6: Martes — Primer avistamiento de Misty (pasillo)
     
 
     "Clases de lenguas y matemáticas generales, en lo que decido en qué especializarme. Dos horas después tenía hambre, así que me dirigí a la cafetería."
-    "Un grupo de chicas caminaba en dirección contraria. Alguien dentro del grupo intentó un chiste, pero nadie respondió. El silencio era incómodo."
+    "Un grupo de chicas caminaba en dirección contraria: una leopardo, una cierva, una zorra y, sacándoles una cabeza, una T-Rex. Alguien dentro del grupo intentó un chiste, pero nadie respondió. El silencio era incómodo."
 
     menu:
         "Hacer un comentario de pasada.":
@@ -122,27 +126,30 @@ label start:
 
      #  escena 7: Martes — Incidente en la cafetería / Primera aparición de Henrietta
     
-    "Estaba terminando algo que en la carta llamaban bistec pero que en la práctica era una conversación filosófica entre la carne y la incertidumbre, cuando alguien pasó corriendo por el pasillo central y un tipo alto le puso el pie."
+    "Estaba terminando algo que en la carta llamaban bistec pero que en la práctica era una conversación filosófica entre la carne y la incertidumbre, cuando un conejo pasó corriendo por el pasillo central y un lobo alto le puso el pie."
     "Una bandeja metálica chocó contra el suelo. Silencio inmediato. Todos voltearon."
 
     menu:
         "Levantarse e intervenir con un chiste.":
             $ puntos_C += 1
-            P "Oigan, tranquilos. Eso fue un ensayo. La presentación oficial es el jueves."
-            "Silencio. Grillos metafóricos."
-            P "Oigan, están muy cerca de los grillos. Les van a robar el momento."
-            "Tampoco funcionó."
-            "Tomé mi charola y seguí con mi día."
+            $ henrietta_broma = True
+            P "Oigan, tranquilos. Eso fue un ensayo. La presentación oficial es el—"
+            E "Esa broma ya la usaste en México, ¿no es cierto?"
+            "Era una buitre con libreta, grabando con el celular. Lo dijo tranquila, como quien da la hora."
+            "Aquí nadie sabe qué chistes hacía yo en México. Nadie."
+            P "Eh... yo... provecho."
+            "Tomé mi charola y me fui. Rápido."
 
         "Quedarse sentado y seguir comiendo.":
             "Seguí comiendo. No era mi drama."
-            "Bueno, técnicamente era el drama de todos porque éramos como cincuenta personas ahí paradas en silencio. Pero no era mi drama."
+            "Bueno, técnicamente era el drama de todos porque éramos como cincuenta, entre humanos, ovejas, panteras y un anquilosaurio, ahí parados en silencio. Pero no era mi drama."
 
      #  escena 8: Miércoles — Encuentro con Misty en el pasillo
     
     "Los precios en el campus son lo que son. Con el apoyo de mis padres alcanza, pero 'alcanza' y 'alcanza para vivir bien' son dos países distintos. Todavía tenía ahorros, pero los ahorros tienen fecha de vencimiento."
 
     show misty at right 
+    "La T-Rex del grupo de ayer me cerró el paso."
     A "El viernes hay una fiesta. Algo casual, sin compromisos."
     "Me pasó una dirección sin dar más explicaciones y se marchó."
     hide misty
@@ -154,7 +161,7 @@ label start:
     show ginevra at right 
 
     P "Buenas. Vi en un folleto que buscaban empleados."
-    "Silencio. Me miraba como si yo fuera un horror cósmico materializado sin previo aviso."
+    "La chica de la caja, una mapache, dio un brinco, soltó un chillido agudo y se quedó tiesa. Me miraba como si yo fuera un horror cósmico materializado sin previo aviso."
     P "¿Están contratando?"
     "Silencio."
     "Tres segundos más, que es el límite razonable antes de que la situación empiece a afectar tu dignidad."
@@ -162,12 +169,12 @@ label start:
     menu:
         "Esperar un poco más antes de irse.":
             P "Oye, no muerdo. Creo."
-            "Ella parpadeó y tuvo un pequeño movimiento, pero nada más."
-            "Nada. Me fui. Concluí que era una mamona, aunque algo en esa reacción no cuadraba del todo."
+            "Ella parpadeó y le tembló el hombro, pero nada más."
+            "Nada. Me fui. Concluí que era una sangrona, de las que se sienten dueñas porque el negocio es de su familia."
 
         "Agradecer e irse.":
             P "Bueno. Gracias de todas formas."
-            "Me fui. Concluí que era una mamona, que es la conclusión lógica con la información disponible."
+            "Me fui. Concluí que era una sangrona, que es la conclusión lógica con la información disponible."
 
     hide ginevra 
 
@@ -184,8 +191,8 @@ label start:
             show ginevra at right 
             P "Perdona. Segunda oportunidad para los dos."
             "Ella me miró. Esta vez no se congeló del todo, solo casi."
-            B "¿Cuándo puedes empezar?"
-            P "El lunes."
+            B "V-vuelve... el viernes."
+            P "El viernes."
             hide ginevra 
 
         "Dejarlo para otro día.":
@@ -218,7 +225,7 @@ label viernes_bifurcacion:
     
 
     "Pasó otro día genérico. Llegó la tarde y sin nada que hacer pensé en mis opciones."
-    "Esto era nuevo. En México siempre había algo — alguien aparecería en el momento oportuno, o había algún lugar a dónde ir, el ruido constante de fondo, ya sabías qué hacer a cada paso. Aquí todavía no tenía rutina que seguir."
+    "Esto era nuevo. En México siempre había algo — alguien aparecía en el momento oportuno, o había algún lugar a dónde ir, el ruido constante de fondo, ya sabías qué hacer a cada paso. Aquí todavía no tenía rutina que seguir."
     "Había tres cosas que podía hacer."
     "La primera era la chica del pasillo, la que me invitó a una fiesta. Había dicho que sería algo casual y sin compromiso."
     "En segundo lugar estaba la pizzería. Todavía estaban contratando y yo todavía necesitaba trabajo."
@@ -247,9 +254,9 @@ label ruta_a_misty:
     show aiden at left
 
     "La fiesta no era lo que esperaba, contraria a lo que la chica había dicho."
-    "Demasiada gente, demasiado ruido, demasiados grupos ya formados que no necesitan a nadie más. Me serví algo, encontré una pared cómoda y decidí que eso contaba como socializar."
-    "Entonces apareció ella."
-    "No fue una entrada dramática. Solo era la persona que todos estaban mirando sin que ella pareciera notarlo, o sin que le importara, que es peor."
+    "Demasiada gente, demasiadas colas que pisar, demasiado ruido, demasiados grupos ya formados que no necesitan a nadie más. Me serví algo, encontré una pared cómoda y decidí que eso contaba como socializar."
+    "Entre lobos aullando la canción y un estegosaurio que no cabía en la sala, apareció ella."
+    "No fue una entrada dramática. Solo era la persona que todos estaban mirando, y caminaba como quien sabe exactamente cuánto la miran. Como si lo hubiera ensayado."
 
     show misty at right 
     A "Tú eres el del pasillo."
@@ -284,13 +291,13 @@ label ruta_b_ginevra:
     show aiden at left
 
     "Volver era, objetivamente, una decisión cuestionable."
-    "La última vez nadie me habló. Pero el dinero seguía siendo el dinero, y la pizzería seguía siendo el lugar más cercano que contrataba, así que empujé la puerta y entré por segunda vez en la semana."
+    "El miércoles casi no me habló. Pero el dinero seguía siendo el dinero, y la pizzería seguía siendo el lugar más cercano que contrataba, así que empujé la puerta y entré otra vez."
 
     show ginevra at right 
-    "Ginevra me miró. Me paré frente a la caja y esperé."
-    P "La semana pasada vine a preguntar por el trabajo. No sé si te acuerdas."
-    "Algo en la cara de Ginevra cambió. Muy poco, pero cambió."
-    B "Me acuerdo."
+    "La chica de la caja me miró. Me paré enfrente y esperé."
+    P "El miércoles vine a preguntar por el trabajo. No sé si te acuerdas."
+    "Algo en su cara cambió. Muy poco, pero cambió."
+    B "M-me acuerdo."
 
     menu:
         "Ir directo al grano — preguntar por el trabajo.":
@@ -298,14 +305,14 @@ label ruta_b_ginevra:
             "Una pausa."
             B "Sí."
             P "Bien."
-            "Saqué el celular para apuntar el horario. Ginevra me lo dio mirando la pantalla, no a mí."
+            "Saqué el celular para apuntar el horario. Ella me lo dio mirando la pantalla, no a mí. Su gafete decía «Ginevra»."
             P "Hasta el lunes entonces."
             "Al cerrarse la puerta, ella soltó el aire."
 
         "Preguntarle si está bien primero.":
             P "Oye, ¿estás bien? La otra vez parecía que te había asustado o algo."
-            "Ginevra me miró un segundo demasiado largo."
-            B "Estoy bien."
+            "La chica, Ginevra según su gafete, me miró un segundo demasiado largo."
+            B "E-estoy bien."
             P "Ah. Bien. ¿Sigue disponible el trabajo?"
             B "Sí."
 
@@ -319,6 +326,10 @@ label ruta_c_henrietta:
     "'Cinco minutos' era obviamente mentira. Nadie pide cinco minutos y son cinco minutos. Pero contesté de todas formas porque no tenía nada mejor que hacer y la curiosidad ganó."
 
     show henrietta at right 
+    if henrietta_broma:
+        "Era ella. La buitre de la libreta. La que sabía lo de México."
+    if not henrietta_broma:
+        "Quien me esperaba era una buitre con libreta."
     C "Gracias por venir."
     P "Cinco minutos."
     C "Claro."
@@ -332,7 +343,7 @@ label ruta_c_henrietta:
             "Henrietta escribió algo en su libreta. Intenté ver qué, pero el ángulo no daba."
             C "¿Sabes por qué me pareces interesante?"
             P "No. Pero sospecho que me lo vas a decir."
-            C "Porque no tienes historia aquí todavía. Eres el único en todo el campus que todavía no es nada."
+            C "Porque has vivido de todo y lo cuentas como si no valiera nada."
             P "Eso es o un insulto muy sofisticado o el cumplido más raro que me han hecho."
             C "Es una observación."
             P "Ah. Peor."
